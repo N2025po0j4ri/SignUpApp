@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SignUpApp.HomePage"
+             Title="HomePage">
+    <VerticalStackLayout>
+        <Label 
+            Text=""
+            x:Name="LblUsername"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label 
+            Text=""
+            x:Name="LblUserEmail"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <!-- Error message -->
+        <Label 
+            Text=""
+            x:Name="MessageLabel"
+            FontAttributes="Bold"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Button Text="Sign-out" Clicked="Button_Clicked" 
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
